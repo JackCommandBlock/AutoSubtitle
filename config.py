@@ -105,7 +105,7 @@ Style: 正文,思源黑体 CN,90,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,
 parakoStyleBackup = """Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: 未定义#正文#1,Resource Han Rounded CN,90,&H00C7C805,&H00FFFFFF,&H00202A34,&H910E0807,-1,0,0,0,100,100,2,0,1,3,0,2,135,135,140,1
 Style: 多多光#正文#1,Resource Han Rounded CN,90,&H00C7C805,&H00FFFFFF,&H00202A34,&H910E0807,-1,0,0,0,100,100,2,0,1,3,0,2,135,135,140,1
-Style: 黑井正义#正文#1,Resource Han Rounded CN,90,&H00587FF9,&H00FFFFFF,&H0637282C,&H910E0807,-1,0,0,0,100,100,2,0,1,3,0,2,135,135,140,1
+Style: 黑井正义#正文#1,Resource Han Rounded CN,90,&H00587FF9,&H00FFFFFF,&H0037282C,&H910E0807,-1,0,0,0,100,100,2,0,1,3,0,2,135,135,140,1
 Style: 粉色#正文#1,Resource Han Rounded CN,90,&H00DD7EFB,&H00FFFFFF,&H00480742,&H910E0807,-1,0,0,0,100,100,2,0,1,3,0,2,135,135,140,1
 Style: 紫色#正文#1,Resource Han Rounded CN,90,&H00F954CA,&H00FFFFFF,&H003A1758,&H910E0807,-1,0,0,0,100,100,2,0,1,3,0,2,135,135,140,1
 Style: 品红色#正文#1,Resource Han Rounded CN,90,&H00BA27F6,&H00FFFFFF,&H002E4141,&H910E0807,-1,0,0,0,100,100,2,0,1,3,0,2,135,135,140,1
